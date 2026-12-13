@@ -1,0 +1,26 @@
+Install Python from python.org and make sure that you select "Add Python to
+env variables"
+
+IDE ?
+Integrated Development Environment
+
+debug, coding, testing, deployments, etc
+etc
+
+Python IDE:-
+Pycharm
+vs code
+jupyter notebook
+spider
+antigravity
+cursor
+
+move 26th and 27th session forward because
+of long weekend.
+
+Data Analytics : Python-> 
+Data Science : Python -> pandas, numpy, matplotlib, 
+AI Engineering : Python -> RAG, Langchain, Langsmith, etc
+
+
+
